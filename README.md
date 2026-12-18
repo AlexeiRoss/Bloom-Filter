@@ -35,7 +35,7 @@ Knowing how to find and apply information is just as important as knowing how to
 - [Oracle Java Documentation](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/BitSe  t.html)
 - [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
 - [Network Applications of Bloom Filters: A Survey](https://graphics.stanford.edu/courses/cs321/Private/Re  adings/bloomfilters.pdf)
-- The original hash formulas were provided as part of the COP3503 assignment. Performance improvements are  based on theoretical analysis and have not yet been benchmarked.
+- The original hash formulas were provided as part of the COP3503 assignment.
 
 
 **Alexei Ross** | University of Central Florida

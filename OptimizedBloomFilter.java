@@ -21,7 +21,7 @@ import java.util.BitSet;
 //
 // This implementation is not thread-safe.
 
-public class BloomFilter 
+public class OptimizedBloomFilter 
 {
     private static final int HASH_FUNCTION_COUNT = 3;
     private final BitSet bloomFilter;
@@ -29,7 +29,7 @@ public class BloomFilter
     private int setBitCount = 0;
 
     // Constructor initializes empty bloomFilter to fixed-size size
-    public BloomFilter(int size) 
+    public OptimizedBloomFilter(int size) 
     {
         if (size <= 0)
         {
@@ -119,7 +119,7 @@ public class BloomFilter
     }
    
     // Merge two bloomFilters of equal length and update corresponding stats
-    public void merge(BloomFilter other)
+    public void merge(OptimizedBloomFilter other)
     {
         if (other == null) 
         {

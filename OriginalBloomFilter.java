@@ -4,12 +4,12 @@
     BloomFilter.java
 */
 
-public class BloomFilter 
+public class OriginalBloomFilter 
 {
     private boolean[] bloomFilter;
 
     // Constructor allocates memory to bloomFilter
-    public BloomFilter(int size) 
+    public OriginalBloomFilter(int size) 
     {
         bloomFilter = new boolean[size];
         for (int i = 0; i < size; i++)
@@ -90,7 +90,7 @@ public class BloomFilter
     }
 
     // Merge this.bloomFilter with the other bloom filter
-    public void merge(BloomFilter other)
+    public void merge(OriginalBloomFilter other)
     {
         if (this.bloomFilter.length != other.bloomFilter.length)
         {

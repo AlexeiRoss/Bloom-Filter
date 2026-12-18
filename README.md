@@ -34,7 +34,7 @@ Knowing how to find and apply information is just as important as knowing how to
 ## References
 - [Oracle Java Documentation](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/BitSe  t.html)
 - [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
-- [Network Applications of Bloom Filters: A Survey – Broder and Mitzenmacher](https://www.eecs.harvard.edu  /~michaelm/postscripts/im2005b.pdf)
+- [Google – Guava BloomFilter API](https://guava.dev/releases/33.4.8-android/api/docs/com/google/common/ha  sh/BloomFilter.html)
 - The original hash formulas were provided as part of the COP3503 assignment.
 
 
